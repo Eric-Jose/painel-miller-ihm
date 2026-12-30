@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+html {
+  background: #15171a;
+  color-scheme: dark;
+}
+
+.hmi {
+  font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* ---------- botões com relevo da IHM ---------- */
+.hmi-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+  font-weight: 700;
+  line-height: 1.14;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  border: 3px solid;
+  border-color: #f3f5fa #59617a #4a5268 #e1e6f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+}
+.hmi-btn:hover {
+  filter: brightness(1.08);
+}
+.hmi-btn:active {
+  transform: translateY(1px);
+  filter: brightness(0.86);
+  border-color: #4a5268 #e1e6f0 #f3f5fa #59617a;
+}
+.hmi-btn:focus-visible,
+.hmi-key:focus-visible {
+  outline: 3px solid #ffd84d;
+  outline-offset: 1px;
+}
+
+.hmi-silver {
+  color: #2e3340;
+  background: linear-gradient(180deg, #eef1f8 0%, #cbd2e2 46%, #a8b2c8 54%, #bdc5d8 100%);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+.hmi-steel {
+  color: #fff;
+  background: linear-gradient(180deg, #b8c1d5 0%, #8f99b1 46%, #737d97 54%, #8791aa 100%);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.75);
+}
+.hmi-red {
+  color: #fff;
+  background: linear-gradient(180deg, #a04638 0%, #842e21 46%, #651c12 54%, #772a1e 100%);
+  border-color: #e3c9c4 #6b3a33 #5a2a24 #d9b8b2;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+}
+.hmi-green {
+  color: #fff;
+  background: linear-gradient(180deg, #5f9228 0%, #afda66 40%, #679c27 62%, #3b6a15 100%);
+  border-color: #e4f0cf #4f6a2c #415a22 #d6e8b8;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.85);
+}
+
+/* ---------- teclas do teclado ---------- */
+.hmi-key {
+  cursor: pointer;
+  font-size: 22px;
+  color: #454b5c;
+  background: linear-gradient(180deg, #cdd4ea, #aeb8d8);
+  border: 2px solid #56608a;
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.6);
+}
+.hmi-key:hover {
+  filter: brightness(1.06);
+}
+.hmi-key:active {
+  background: #8d98bd;
+  box-shadow: inset 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* ---------- animações ---------- */
+.hmi-fluxo {
+  stroke-dasharray: 7 17;
+  animation: fluxo 0.6s linear infinite;
+}
+@keyframes fluxo {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+.hmi-gota {
+  animation: gota 0.8s linear infinite;
+}
+@keyframes gota {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(112px);
+    opacity: 0.1;
+  }
+}
+.hmi-cursor {
+  animation: piscar 1s steps(1) infinite;
+}
+@keyframes piscar {
+  50% {
+    opacity: 0;
+  }
+}

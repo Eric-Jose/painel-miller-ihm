@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.ghdevice.json
+.ghtoken.tmp
+*.log
+npm-debug.log*
+.DS_Store
+_thumbs/

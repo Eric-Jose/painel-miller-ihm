@@ -1,0 +1,47 @@
+================================================================
+PAINEL MILLER — IHM DE ASPERSÃO DE CARCAÇAS (SIMULADOR)
+================================================================
+
+COMO USAR
+---------
+1. Baixe o arquivo  MILLER-IHM-Aspersao.html
+2. Salve em uma pasta do computador.
+3. Dê um duplo clique no arquivo: ele abre no Chrome, Edge ou
+   Firefox, sem precisar de internet nem instalar nada.
+4. O painel fica igual ao da foto: telas SISTEMA e SINÓTICO,
+   6 câmaras, bombas, válvulas, tanque e HISTÓRICO com gráficos.
+
+SENHA DOS PARÂMETROS
+--------------------
+Senha: 12345678
+
+Ela é pedida para alterar:
+- tempo de repouso (tempo desligado), tempo ligado e total;
+- FORCE das câmaras;
+- SET do nível do tanque;
+- data e hora (botão RCT).
+
+Botões de operação (LIGA/DESLIGA bombas, VS, CICLO e AUTO)
+não pedem senha.
+
+IMPORTANTE — LEIA ANTES DE USAR NA FÁBRICA
+------------------------------------------
+Este arquivo é um SIMULADOR com dados fictícios. Ele NÃO está
+ligado ao CLP/equipamento real e NÃO comanda as bombas, válvulas
+ou câmaras da planta. O status "TCP OK — Comunicação com o CLP
+ativa (simulada)" é apenas visual.
+
+Para ler e comandar o equipamento de verdade é necessário:
+- um computador na mesma rede do CLP;
+- o IP e o modelo do CLP;
+- os endereços (tags) de temperatura, nível, bombas, válvulas
+  e câmaras, fornecidos pelo programador do CLP;
+- um programa de ponte (backend) entre o CLP e este painel.
+
+O DEFEITO "TCP Read Error 22" DO PAINEL FÍSICO
+----------------------------------------------
+É um erro de comunicação do IHM Delta com o CLP. Chame a
+manutenção para verificar cabo/rede, IP e o CLP. Este simulador
+não corrige esse defeito no equipamento.
+
+Versão gerada em 30/12/2026.
